@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these macros, please cite them as below."
+title: "Bulbar conjunctival vessel morphometry: Fiji/ImageJ macros"
+type: software
+version: "1.0"
+license: MIT
+authors:
+  - family-names: "Alvarado"
+    given-names: "Carlos"
+    orcid: "https://orcid.org/0009-0008-8402-4523"
+    affiliation: "Department of Ophthalmology, Hospital Universitario \"Dr. José Eleuterio González\", Universidad Autónoma de Nuevo León"
+keywords:
+  - bulbar conjunctiva
+  - vessel density
+  - fractal dimension
+  - slit-lamp photography
+  - ImageJ
